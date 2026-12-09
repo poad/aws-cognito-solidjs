@@ -140,3 +140,4 @@ cdk.out
 
 !.eslintrc.js
 github_pull_request.md
+.DS_Store
